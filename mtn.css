@@ -1,0 +1,177 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+ul {
+  display: flex;
+  list-style: none;
+  justify-content: space-between;
+}
+.a {
+  display: flex;
+  justify-content: space-around;
+}
+.b {
+  color: white;
+  width: 130%;
+}
+.c {
+  width: 130%;
+  color: yellow;
+}
+footer {
+  background-color: black;
+  height: 30vh;
+}
+.d:hover {
+  color: white;
+  text-decoration: underline;
+  text-decoration-color: white;
+}
+.e:hover {
+  color: white;
+  text-decoration: underline;
+  text-decoration-color: white;
+}
+.f:hover {
+  color: white;
+  text-decoration: underline;
+  text-decoration-color: yellow;
+}
+.g:hover {
+  color: white;
+  text-decoration: underline;
+  text-decoration-color: white;
+}
+li {
+  list-style: none;
+}
+.h:hover {
+  color: white;
+  text-decoration: underline;
+  text-decoration-color: white;
+}
+.i:hover {
+  color: white;
+  text-decoration: underline;
+  text-decoration-color: white;
+}
+.j {
+  width: 80%;
+  margin-left: 10%;
+}
+.k {
+  color: white;
+}
+.l {
+  width: 30%;
+  font-size: 13px;
+}
+.m {
+  font-size: 15px;
+}
+.n {
+  position: fixed;
+  font-size: 50px;
+  bottom: 0;
+  right: 0;
+}
+.footer {
+
+  
+  width: 100%;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+}
+#a {
+  width: 50%;
+  margin-left: 10%;
+}
+#b {
+  display: flex;
+  padding: 2%;
+  width: 90%;
+  border-radius: 15px;
+  margin-left: 5%;
+  background-color: rgba(255, 208, 0, 0.888);
+  justify-content: space-between;
+}
+#c {
+  /* height: 50px;
+    width: 50px;
+    border-radius: 50%; 
+    background-color: yellow; */
+  color: black;
+}
+#d {
+  width: 50%;
+}
+#z {
+  border-top: none;
+  border-left: none;
+  border-right: none;
+  padding: 1%;
+  width: 150%;
+}
+#w {
+  background-color: yellow;
+  height: 50vh;
+  width: 40%;
+  padding: 3%;
+}
+.body {
+  display: flex;
+  justify-content: space-between;
+  width: 80%;
+  margin-left: 10%;
+}
+.container {
+  background-image: url(camaro.jpeg);
+  height: 75vh;
+  background-repeat: no-repeat;
+  background-size: cover;
+  width: 100%;
+  background-position: 100%;
+  animation-name: changePic;
+  animation-duration: 5s;
+  animation-iteration-count: infinite;
+}
+@keyframes changePic{
+    0%{background-image: url(camaro.jpeg);}
+    25%{background-image: url(dowmload.jpeg);}
+    50%{background-image: url(images.jpeg);}
+    75%{background-image: url(last2.webp);}
+    100%{background-image: url(camaro.jpeg);}
+}
+.nav {
+  position: fixed;
+  width: 100%;
+}
+.container2 {
+  position: absolute;
+  top: 35%;
+  left: 10%;
+font-size: 2em;
+color: black;
+}
+.container3{
+     position: absolute;
+  top: 55%;
+  left: 3%;
+    background-color: grey;
+    width: 90%;
+   border-radius: 10px;
+    padding: 2%; 
+}
+.we1{
+    padding: 1%;
+    border-radius: 20px;
+    width: 15%;
+    background-color: grey;
+}
+.container4{
+ display: flex;
+ justify-content: space-between;
+ width: 60%;
+}
